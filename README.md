@@ -1,2 +1,5 @@
 # github-practice
 学习 GitHub 的练习仓库
+## 学习记录
+
+- 我已经通过 SSH 把本地提交推送到 GitHub。
